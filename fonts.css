@@ -49,3 +49,48 @@
   font-style: normal;
   font-display: swap;
 }
+
+/* Averia Serif Libre, SIL OFL 1.1. Google Fonts delivery v19. */
+:root { --font-averia: "Averia Serif Libre", Georgia, serif; }
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./vendor/fonts/AveriaSerifLibre-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./vendor/fonts/AveriaSerifLibre-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./vendor/fonts/AveriaSerifLibre-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./vendor/fonts/AveriaSerifLibre-LightItalic.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./vendor/fonts/AveriaSerifLibre-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./vendor/fonts/AveriaSerifLibre-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

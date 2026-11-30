@@ -1,0 +1,32 @@
+@import url("/fonts.css?v=arb-272-support");
+
+:root {
+  color-scheme: dark;
+  background: #111;
+  color: #f6f6f6;
+  font: 16px/1.6 "Geist", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { max-width: 840px; margin: 0 auto; padding: clamp(20px, 5vw, 48px); }
+.support-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.support-brand { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 630; text-decoration: none; }
+.support-brand img { width: 21px; height: 21px; filter: brightness(0) invert(1); }
+a { color: #aac4ff; text-underline-offset: .23em; }
+a:focus-visible { outline: 2px solid #aac4ff; outline-offset: 4px; }
+main { margin-top: clamp(38px, 8vw, 86px); }
+h1 { margin: .3em 0 .45em; font: italic 400 clamp(35px, 7vw, 61px)/1.08 "Averia Serif Libre", Georgia, serif; letter-spacing: -.04em; }
+h2 { margin: 29px 0 6px; font-size: 19px; line-height: 1.3; }
+p, ol, ul { margin: 8px 0 15px; }
+ol, ul { padding-left: 24px; }
+li + li { margin-top: 7px; }
+.support-intro { color: #c9c9cd; font-size: 1.08rem; }
+.support-callout { margin-top: 25px; padding: 15px 20px; border: 1px solid #4b6fad; border-radius: 11px; background: #112449; }
+.support-callout h2 { margin-top: 0; }
+.support-callout p { margin-bottom: 0; }
+footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid #383839; color: #c9c9cd; }

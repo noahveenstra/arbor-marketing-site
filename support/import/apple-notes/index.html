@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Bring over individual Markdown files or a folder with a supported notes-exporter manifest.">
+  <title>Import from Apple Notes | Arbor Support</title>
+  <link rel="stylesheet" href="/support/support.css">
+</head>
+<body>
+  <header class="support-nav">
+    <a class="support-brand" href="/"><img src="/arbor-mark.svg" alt="">Arbor Support</a>
+    <a href="/support/import/">All import guides</a>
+  </header>
+  <main>
+    <h1>Import from Apple Notes</h1>
+    <p class="support-intro">Bring over individual Markdown files or a folder with a supported notes-exporter manifest.</p>
+    <h2>Export individual notes on a Mac</h2>
+    <ol>
+      <li>In Apple Notes, open the note you want to bring over.</li>
+      <li>In the File menu, choose the export option and select <strong>Markdown</strong>. Save the file somewhere you can find it from your browser.</li>
+      <li>Repeat for the other notes you want to import.</li>
+    </ol>
+    <h2>Import the files in Arbor</h2>
+    <ol>
+      <li>Return to the <strong>Import</strong> step in Arbor Notes. If you already finished setup, open <strong>Settings → General → Markdown files</strong> instead.</li>
+      <li>Select <strong>Choose Markdown files</strong> in setup or <strong>Choose files…</strong> in Settings. Select the <code>.md</code> or <code>.markdown</code> files you want to bring over.</li>
+      <li>Open a few of the imported notes and check their titles, text, and links before moving the rest.</li>
+    </ol>
+    <h2>Import a notes-exporter folder</h2>
+    <ol>
+      <li>On a Mac, use the third-party notes-exporter tool to export to Markdown. Follow its getting-started guide and keep the generated <code>manifest.json</code> with the exported files.</li>
+      <li>In Arbor setup, choose <strong>Choose Apple Notes export folder</strong>. From Settings, open <strong>General → Markdown files</strong> and choose the <strong>Import notes-exporter folder</strong> option.</li>
+      <li>Pick the folder whose top level contains <code>manifest.json</code>. Review Arbor’s counts and warnings, then confirm the import.</li>
+    </ol>
+    <aside class="support-callout">
+      <h2>What comes over</h2>
+      <p>Individual files bring their Markdown text and use filenames as titles. The manifest route also uses supported source dates and folder information. Attachments, audio, and Apple Notes–specific features may need to stay in your original library.</p>
+    </aside>
+  </main>
+  <footer>Sources · <a href="https://support.apple.com/guide/notes/import-export-and-print-notes-not201900c07/mac">Apple Notes User Guide</a> · <a href="https://github.com/storizzi/notes-exporter/blob/main/GUIDE-BASIC.md">notes-exporter getting-started guide</a></footer>
+</body>
+</html>
